@@ -1,0 +1,2 @@
+# Intentionally empty. Cloudflare Pages serves slug/index.html at /slug/ natively.
+# Do not add .html or clean-URL rules here: they cause redirect loops.
